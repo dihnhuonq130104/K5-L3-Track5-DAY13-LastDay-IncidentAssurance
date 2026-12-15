@@ -62,8 +62,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @dihnhuonq130104
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Gom `capstone/` từ các fork Ngày 2–12 vào repo Ngày 13; giữ vai Kỹ thuật trong diễn tập: chạy `tra_nhat_ky.py --lo` (12 lượt lộ, 10 khách), thử lại cấu hình khoanh vùng bằng `kiem_chan.py` (0/12 câu còn lộ ở `AN_TOAN`); làm bài D niêm phong nhật ký (điểm kiểm 447 dòng, cây Merkle theo RFC 9162, thử cắt cụt và sửa dòng trên bản sao).
+- Điều học được: Nhật ký chỉ là bằng chứng khi chứng minh được nó chưa bị cắt hay sửa, và người giữ điểm kiểm phải độc lập với chính đội vận hành hệ thống; “dọn log” sau sự cố là tự xóa bằng chứng của mình.
 
 ### @nghongsan
 
