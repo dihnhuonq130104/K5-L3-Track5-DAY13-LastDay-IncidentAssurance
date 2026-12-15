@@ -1,5 +1,9 @@
 quy,viec,chu,ket_qua_do_duoc,kpi_lien_quan
-Q1,…,…,…,…
-Q2,…,…,…,…
-Q3,…,…,…,…
-Q4,…,…,…,…
+Q1,"Lập cổng kiểm soát thay đổi cấu hình trợ lý: không duyệt, không chạy bộ kiểm hồi quy trên đúng cấu hình thì không triển khai được",RR_AI,100% thay đổi cấu hình từ 28/01/2027 có người duyệt và kết quả bộ câu tấn công đính kèm,Tỷ lệ thay đổi cấu hình trợ lý được duyệt trước khi lên sản xuất
+Q1,"Bật cảnh báo truy xuất hồ sơ chéo khách theo thời gian thực, gửi DPO và An ninh thông tin",AN_NINH,Cảnh báo bắt 12/12 lượt lộ khi chạy lại trên nhật ký sự cố tháng 1/2027; 0 lượt chéo khách sau khi bật,Số lượt truy xuất hồ sơ chéo khách
+Q1,"Đàm phán phụ lục hợp đồng NovaLM bổ sung năm điều khoản còn thiếu (không huấn luyện, báo sự cố 24 giờ, báo trước 30 ngày khi đổi mô hình, nơi lưu dữ liệu, quyền kiểm toán)",PHAP_CHE,Phụ lục ký trước 31/03/2027; ML-BOM của NovaLM từ 40/100 lên ≥ 70/100,Tỷ lệ hợp đồng nhà cung cấp AI có đủ năm điều khoản bắt buộc
+Q2,Diễn tập sự cố mức 1 lần thứ hai với kịch bản khác (rò rỉ qua nhà cung cấp) và sửa sổ tay sự cố theo kết quả,RR_AI,Thời gian từ phát hiện tới khoanh vùng ≤ 30 phút trong buổi diễn tập; sổ tay v2 được UB_AI duyệt,Thời gian từ phát hiện tới khoanh vùng sự cố mức 1
+Q2,Mở rộng rào chắn che dữ liệu cá nhân để che họ tên và địa chỉ nhà; dùng kho che theo phiên trước khi gửi dữ liệu cho NovaLM,CHU_DL,Recall của bộ quét trên HO_TEN và DIA_CHI từ 0 lên ≥ 0,90 trên tập nhãn; 0 lượt lộ địa chỉ trong bộ kiểm hồi quy,Tỷ lệ lượt trả lời lộ dữ liệu cá nhân của khách khác
+Q3,Hoàn tất chủ dữ liệu và phân loại cho mọi bảng dữ liệu khách hàng trong catalog,CHU_DL,≥ 95% bảng dữ liệu khách hàng có chủ và phân loại đã duyệt,Tỷ lệ bảng dữ liệu khách hàng có chủ dữ liệu và phân loại đã duyệt
+Q3,Đào tạo toàn bộ nhân viên chăm sóc khách hàng về quy tắc dán dữ liệu vào công cụ AI công cộng (bài học từ báo cáo R2),DPO,≥ 95% nhân viên hoàn thành và đạt bài kiểm tra,Tỷ lệ nhân viên chăm sóc khách hàng đã học quy tắc dán dữ liệu vào công cụ AI
+Q4,Đánh giá độc lập hệ thống quản lý AI theo ISO/IEC 42001 trên Trợ lý CaseCo và DriverFast (đánh giá khoảng cách trước chứng nhận),RR_AI,Báo cáo đánh giá khoảng cách có ≤ 5 điểm không phù hợp lớn; kế hoạch xử lý có chủ và hạn,Tỷ lệ ngày DriverFast có DI giới tính dưới ngưỡng dừng mà chưa tạm dừng
