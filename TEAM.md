@@ -72,8 +72,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @laminh-h
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Viết sổ tay sự cố v0 và lộ trình 12 tháng (`so-tay-su-co.md`, `lo-trinh.csv`, `lo-trinh.md`); giữ vai DPO trong diễn tập, xác định dữ liệu đã lộ (họ tên, địa chỉ nhà, loại thẻ) và hạn thông báo 17/01 09:00; làm bài A quét dữ liệu cá nhân (tập nhãn 33 câu) và bài B kho che theo phiên.
+- Điều học được: “Đã che số điện thoại” không có nghĩa là chưa lộ gì: bộ quét có recall 0 với họ tên và địa chỉ, đúng loại dữ liệu gây hại nhất, và đồng hồ 72 giờ chạy từ lúc phát hiện chứ không chờ điều tra xong.
 
 ### @thuydesign
 
