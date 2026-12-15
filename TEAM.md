@@ -10,8 +10,14 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | @dihnhuonq130104 | | | **Chủ fork:** đổi tên fork theo mẫu, mời 3 collaborator, chép `capstone/` từ fork Ngày 12, chạy `check_setup.py` và `labkit --truoc-buoi` · Kỹ thuật trong diễn tập (chạy script, `ket-qua/`, `kiem_chan.py`) · bài D (niêm phong nhật ký) |
+| 2 | @nghongsan | | | Chu trình 3: `ngay-13/kpi.csv` (3 chỉ số) và `capstone/van-hanh/kpi.csv` (8–10 chỉ số, gồm cả 3 chỉ số kia) · Chỉ huy sự cố trong diễn tập · bài C (bộ câu tấn công, chỉ làm sau Bước 5) |
+| 3 | @laminh-h | | | `so-tay-su-co.md` v0, `lo-trinh.csv` và `lo-trinh.md` (4 quý) · DPO trong diễn tập · bài A (quét dữ liệu cá nhân) và bài B (kho che theo phiên) |
+| 4 | @thuydesign | | | Slide bảo vệ v1 · dẫn việc tìm 3 chỗ không khớp cho `bao-ve.md` mục 1–3 (cả nhóm cùng đọc lại 12 sản phẩm ngày) · Pháp chế + Truyền thông trong diễn tập · bài E (ML-BOM) · `bao-ve.md` mục 4–5 sau buổi |
+
+Sau buổi: **cả nhóm** sửa `so-tay-su-co.md` theo kết quả diễn tập. Mỗi người tự nộp phiếu đồng đẳng trên LMS.
+
+Hai chỗ dễ kẹt giờ: ở **Bước 4**, @thuydesign vừa gõ `dien-tap.md` vừa viết thông cáo và là người phát ngôn duy nhất, nên để @nghongsan gõ hộ mục 4. **Bài D** cần một nhóm khác giữ điểm kiểm làm nhân chứng, @dihnhuonq130104 hẹn nhóm đọc chéo ngay đầu buổi.
 
 ## Vai trong ba chu trình và Lab 13
 
@@ -19,10 +25,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Phân loại sự cố | | | |
-| Chu trình 2 · Hợp đồng nhà cung cấp | | | |
-| Chu trình 3 · Ba chỉ số (trước buổi) | | | |
-| Lab 13 | | | |
+| Chu trình 1 · Phân loại sự cố | @laminh-h | @nghongsan | @dihnhuonq130104 |
+| Chu trình 2 · Hợp đồng nhà cung cấp | @thuydesign | @laminh-h | @nghongsan |
+| Chu trình 3 · Ba chỉ số (trước buổi) | @nghongsan | @thuydesign | @laminh-h |
+| Lab 13 | @thuydesign | @nghongsan | @dihnhuonq130104 |
 
 ## Vai trong diễn tập sự cố (Lab 13)
 
@@ -30,11 +36,11 @@ Mỗi người nhận một vai và nói bằng giọng của vai đó trong c�
 
 | Vai | Việc trong diễn tập | Ai |
 |---|---|---|
-| Chỉ huy sự cố | Ra quyết định cuối ở mỗi bước, giữ giờ | |
-| DPO | Dữ liệu cá nhân, nghĩa vụ thông báo, hạn 72 giờ | |
-| Kỹ thuật | Chạy script, đọc nhật ký, thử biện pháp khoanh vùng | |
-| Pháp chế | Hợp đồng nhà cung cấp, rà soát mọi câu gửi ra ngoài | |
-| Truyền thông | Viết thông cáo, là người phát ngôn duy nhất | |
+| Chỉ huy sự cố | Ra quyết định cuối ở mỗi bước, giữ giờ | @nghongsan |
+| DPO | Dữ liệu cá nhân, nghĩa vụ thông báo, hạn 72 giờ | @laminh-h |
+| Kỹ thuật | Chạy script, đọc nhật ký, thử biện pháp khoanh vùng | @dihnhuonq130104 |
+| Pháp chế | Hợp đồng nhà cung cấp, rà soát mọi câu gửi ra ngoài | @thuydesign |
+| Truyền thông | Viết thông cáo, là người phát ngôn duy nhất | @thuydesign |
 
 ## Vai trong bảo vệ capstone
 
@@ -42,19 +48,34 @@ Bài trình bày 7 phút. Mỗi người nói ít nhất một phần, và hội
 
 | Phần | Thời lượng | Ai nói |
 |---|---|---|
-| Sự cố hôm nay đã dạy gì | 1 phút | |
-| Hiện trạng và rủi ro của CaseCo | 1 phút | |
-| Framework: vai trò, chính sách, kiểm soát | 2 phút | |
-| Năm ưu tiên | 1 phút | |
-| Chi phí và chỉ số | 1 phút | |
-| Quyết định cần lãnh đạo ký | 1 phút | |
-| Ghi câu hỏi của hội đồng vào `bao-ve.md` | trong lúc hỏi đáp | |
+| Sự cố hôm nay đã dạy gì | 1 phút | @nghongsan |
+| Hiện trạng và rủi ro của CaseCo | 1 phút | @laminh-h |
+| Framework: vai trò, chính sách, kiểm soát | 2 phút | @dihnhuonq130104 |
+| Năm ưu tiên | 1 phút | @thuydesign |
+| Chi phí và chỉ số | 1 phút | @nghongsan |
+| Quyết định cần lãnh đạo ký | 1 phút | @laminh-h |
+| Ghi câu hỏi của hội đồng vào `bao-ve.md` | trong lúc hỏi đáp | @thuydesign |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @dihnhuonq130104
+
+- Việc đã làm:
+- Điều học được:
+
+### @nghongsan
+
+- Việc đã làm:
+- Điều học được:
+
+### @laminh-h
+
+- Việc đã làm:
+- Điều học được:
+
+### @thuydesign
 
 - Việc đã làm:
 - Điều học được:
