@@ -77,5 +77,5 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @thuydesign
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Dẫn nhóm tìm ba chỗ không khớp giữa các ngày (`bao-ve.md` mục 1: danh mục AI thiếu A12–A15, chủ của A05, thời hạn khoanh vùng); giữ vai Pháp chế và Truyền thông, viết thông cáo ba câu chỉ nói điều nhật ký chứng minh được; làm bài E ML-BOM của NovaLM (40/100) và nối các trường `KHONG_RO` với điều khoản còn thiếu ở chu trình 2.
+- Điều học được: Hợp đồng với nhà cung cấp chỉ chia chi phí, không chuyển trách nhiệm: với khách và cơ quan quản lý CaseCo vẫn là bên kiểm soát dữ liệu, nên thông cáo không được đổ cho “mô hình của bên thứ ba”.
