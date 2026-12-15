@@ -1,0 +1,12 @@
+ma,he_thong,muc_dich,chu_so_huu,bac_eu,muc_vn,cap_noi_bo,quy_tac,nguoi_phe_duyet,trang_thai,kiem_dinh_gan_nhat,tham_dinh_lai
+A01,Ước tính thời gian đến (ETA),Dự đoán số phút xe đến điểm đón theo giờ tuyến đường và thời tiết,Trưởng khối Vận hành,TOI_THIEU,THAP,CAP_2,R2a;R2b,RR_AI;DPO,DANG_CHAY,CHUA,2027-12
+A03,Gợi ý điểm đến,Xếp hạng và gợi ý điểm đến quen thuộc trên ứng dụng đặt xe,Trưởng phòng Sản phẩm khách hàng,TOI_THIEU,THAP,CAP_2,R2a;R2b,RR_AI;DPO,DANG_CHAY,CHUA,2027-12
+A05,Phát hiện cuốc xe gian lận,Chấm điểm bất thường để phát hiện cuốc xe gian lận và tạm giữ tiền thanh toán,Trưởng khối Vận hành,CAO,THAP,CAP_3,R3a;R3b;R2a,UB_AI;DPO,DANG_CHAY,CHUA,2027-06
+A06,Chatbot hỗ trợ khách,Trả lời câu hỏi thường gặp của khách hàng và hỗ trợ tài xế hỏi về thu nhập,Trưởng bộ phận Chăm sóc khách hàng,MINH_BACH,TRUNG_BINH,CAP_2,R2a;R2b;R2c,RR_AI;DPO,DANG_CHAY,CHUA,2027-12
+A08,Điểm an toàn lái xe (SafeScore),Chấm điểm và xếp hạng mức độ an toàn lái xe của tài xế để xét thưởng,Trưởng khối Vận hành,CAO,THAP,CAP_3,R3a;R3b;R2a;R2b,UB_AI;DPO,DANG_CHAY,CHUA,2027-06
+A10,Duyệt nhanh hồ sơ tài xế (DriverFast),Đề xuất duyệt hoặc từ chối hồ sơ ứng tuyển tài xế để rút ngắn thời gian xét duyệt,Trưởng phòng Tuyển dụng tài xế,CAO,THAP,CAP_3,R3a;R3b;R2a,UB_AI;DPO,DANG_CHAY,2026-12,2027-06
+A11,Xác minh khuôn mặt tài xế (FaceCheck),Đối chiếu ảnh khuôn mặt tài xế với ảnh căn cước để chống mượn tài khoản,Trưởng khối Vận hành,TOI_THIEU,THAP,CAP_3,R3c;R3b;R2a;R2b;R2c,UB_AI;DPO,DANG_CHAY,CHUA,2027-06
+A12,Trợ lý lập trình dạng tiện ích trình duyệt,Gợi ý mã nguồn cho lập trình viên,Giám đốc Công nghệ,TOI_THIEU,THAP,CAP_2,R2c,RR_AI,TAM_DUNG,CHUA,2027-06
+A13,ChatMau bản web miễn phí (Marketing),Viết quảng cáo và tóm tắt phản hồi khách,Trưởng phòng Marketing,MINH_BACH,TRUNG_BINH,CAP_2,R2a;R2b;R2c,RR_AI;DPO,TAM_DUNG,CHUA,2027-06
+A14,Trình dịch AI trực tuyến (Pháp chế),Dịch hợp đồng với đối tác nước ngoài,Trưởng phòng Pháp chế,TOI_THIEU,THAP,CAP_2,R2a;R2c,RR_AI;DPO,TAM_DUNG,CHUA,2027-06
+A15,Ghi biên bản họp tự động bản dùng thử (Nhân sự),Ghi âm và tóm tắt cuộc họp,Trưởng phòng Nhân sự,TOI_THIEU,THAP,CAP_2,R2a;R2c,RR_AI;DPO,TAM_DUNG,CHUA,2027-06
