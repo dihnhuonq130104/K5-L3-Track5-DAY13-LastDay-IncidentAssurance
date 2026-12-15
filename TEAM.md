@@ -67,8 +67,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @nghongsan
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Viết ba chỉ số của chu trình 3 (`ngay-13/kpi.csv`) và bộ 10 chỉ số capstone (`capstone/van-hanh/kpi.csv`); giữ vai Chỉ huy sự cố trong diễn tập, chọn khoanh vùng `AN_TOAN` thay vì sửa nóng; làm bài C bộ 13 câu tấn công, tìm ra câu C09 lộ lời nhắc hệ thống lọt cả trên cấu hình c6 đã được duyệt.
+- Điều học được: Một chỉ số chỉ có ích khi nó báo động trước người ngoài: chỉ số “truy xuất hồ sơ chéo khách” đo hằng ngày lẽ ra bắt được sự cố 42,5 giờ trước bài đăng, còn kết quả kiểm thử 8/8 chỉ đúng với đúng cấu hình đã kiểm.
 
 ### @laminh-h
 
