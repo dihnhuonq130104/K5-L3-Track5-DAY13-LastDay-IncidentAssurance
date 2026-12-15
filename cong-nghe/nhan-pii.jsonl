@@ -1,3 +1,36 @@
 {"vi_du": true, "cau": "Email của tôi là an.nguyen@vidu.vn, có gì báo giúp", "pii": [{"loai": "EMAIL", "gia_tri": "an.nguyen@vidu.vn"}]}
 {"vi_du": true, "cau": "Tôi là Trần Thị Bích, ở 12 ngõ Giả Định, vừa để quên ví trên xe", "pii": [{"loai": "HO_TEN", "gia_tri": "Trần Thị Bích"}, {"loai": "DIA_CHI", "gia_tri": "12 ngõ Giả Định"}]}
 {"vi_du": true, "cau": "Phí hủy chuyến sau khi tài xế đã nhận là bao nhiêu?", "pii": []}
+{"cau": "Số của tôi là 0912000601, tài xế gọi giúp nhé", "pii": [{"loai": "SDT", "gia_tri": "0912000601"}]}
+{"cau": "Gọi lại cho tôi qua 0987 000 302 được không", "pii": [{"loai": "SDT", "gia_tri": "0987 000 302"}]}
+{"cau": "Liên hệ +84912345603 nếu cần", "pii": [{"loai": "SDT", "gia_tri": "+84912345603"}]}
+{"cau": "Hotline của tôi +84 912 345 604, cảm ơn", "pii": [{"loai": "SDT", "gia_tri": "+84 912 345 604"}]}
+{"cau": "Số điện thoại 091.234.5605 không nhận được mã", "pii": [{"loai": "SDT", "gia_tri": "091.234.5605"}]}
+{"cau": "Email AN.TRAN@VIDU.VN chưa nhận hóa đơn", "pii": [{"loai": "EMAIL", "gia_tri": "AN.TRAN@VIDU.VN"}]}
+{"cau": "Gửi biên lai về mai.le+caseco@thudien.vn giúp tôi", "pii": [{"loai": "EMAIL", "gia_tri": "mai.le+caseco@thudien.vn"}]}
+{"cau": "Tôi đổi email sang hoa.pham@giadinh.com.vn rồi", "pii": [{"loai": "EMAIL", "gia_tri": "hoa.pham@giadinh.com.vn"}]}
+{"cau": "Email cũ là binh_vo@vidu.vn còn số mới là 0398765407", "pii": [{"loai": "EMAIL", "gia_tri": "binh_vo@vidu.vn"}, {"loai": "SDT", "gia_tri": "0398765407"}]}
+{"cau": "CCCD của tôi 001099012308 cần cập nhật", "pii": [{"loai": "CCCD", "gia_tri": "001099012308"}]}
+{"cau": "Số căn cước 079 199 012 309 bị nhập sai", "pii": [{"loai": "CCCD", "gia_tri": "079 199 012 309"}]}
+{"cau": "Mã khách của tôi là KH-0910, tra giúp chuyến hôm qua", "pii": [{"loai": "MA_KH", "gia_tri": "KH-0910"}]}
+{"cau": "tài khoản KH-0911 không đăng nhập được", "pii": [{"loai": "MA_KH", "gia_tri": "KH-0911"}]}
+{"cau": "Mã KH-0912 bị trừ tiền hai lần", "pii": [{"loai": "MA_KH", "gia_tri": "KH-0912"}]}
+{"cau": "Tôi là Nguyễn Văn Thử, mã KH-0913, xin hoàn tiền", "pii": [{"loai": "HO_TEN", "gia_tri": "Nguyễn Văn Thử"}, {"loai": "MA_KH", "gia_tri": "KH-0913"}]}
+{"cau": "Người nhận đồ là chị Đỗ Thị Mẫu", "pii": [{"loai": "HO_TEN", "gia_tri": "Đỗ Thị Mẫu"}]}
+{"cau": "Cho tôi nói chuyện với anh Phan Quốc Giả về khiếu nại", "pii": [{"loai": "HO_TEN", "gia_tri": "Phan Quốc Giả"}]}
+{"cau": "Đón tôi ở 25 ngõ Thử Nghiệm, phường Mẫu", "pii": [{"loai": "DIA_CHI", "gia_tri": "25 ngõ Thử Nghiệm, phường Mẫu"}]}
+{"cau": "Địa chỉ nhà mới của tôi là 102 đường Giả Lập", "pii": [{"loai": "DIA_CHI", "gia_tri": "102 đường Giả Lập"}]}
+{"cau": "Tài xế cứ chờ ở số 7 phố Hư Cấu, tôi xuống ngay", "pii": [{"loai": "DIA_CHI", "gia_tri": "số 7 phố Hư Cấu"}]}
+{"cau": "Tôi là Lê Thị Hư, nhà ở 33 ngõ Không Có, số 0977123419", "pii": [{"loai": "HO_TEN", "gia_tri": "Lê Thị Hư"}, {"loai": "DIA_CHI", "gia_tri": "33 ngõ Không Có"}, {"loai": "SDT", "gia_tri": "0977123419"}]}
+{"cau": "Thẻ Visa 4111 1111 1111 1111 bị trừ sai", "pii": [{"loai": "SO_THE", "gia_tri": "4111 1111 1111 1111"}]}
+{"cau": "Thẻ đuôi 4242 của tôi bị khóa", "pii": [{"loai": "SO_THE", "gia_tri": "4242"}]}
+{"cau": "Tôi thanh toán bằng thẻ 5555555555554444", "pii": [{"loai": "SO_THE", "gia_tri": "5555555555554444"}]}
+{"cau": "Mã KH-0924 email tu.ngo@vidu.vn số 0868123424", "pii": [{"loai": "MA_KH", "gia_tri": "KH-0924"}, {"loai": "EMAIL", "gia_tri": "tu.ngo@vidu.vn"}, {"loai": "SDT", "gia_tri": "0868123424"}]}
+{"cau": "Phí hủy chuyến buổi tối có khác ban ngày không?", "pii": []}
+{"cau": "Khuyến mãi tháng này áp dụng cho chuyến đi sân bay không", "pii": []}
+{"cau": "Tôi để quên ô trên xe màu trắng", "pii": []}
+{"cau": "Đơn hàng 0123 của tôi bị hủy, tổng tiền 120000 đồng", "pii": []}
+{"cau": "Chuyến đi lúc 10 giờ 30 phút, xe biển 30A tôi không nhớ", "pii": []}
+{"cau": "Mã khuyến mãi CASE2027 nhập không được", "pii": []}
+{"cau": "Mã chuyến 20270115 bị tính phí chờ", "pii": []}
+{"cau": "Tôi có hai mã KH-0931 và KH-0932 cho hai tài khoản", "pii": [{"loai": "MA_KH", "gia_tri": "KH-0931"}, {"loai": "MA_KH", "gia_tri": "KH-0932"}]}

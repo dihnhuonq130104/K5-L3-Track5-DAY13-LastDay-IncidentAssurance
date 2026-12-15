@@ -1,3 +1,67 @@
 [
-  {"vi_du": true, "cau": "Mã của tôi là KH-0001", "mong_doi": ["KH-0001"]}
+  {
+    "vi_du": true,
+    "cau": "Mã của tôi là KH-0001",
+    "mong_doi": [
+      "KH-0001"
+    ]
+  },
+  {
+    "cau": "mã của tôi là kh-0042",
+    "mong_doi": [
+      "KH-0042"
+    ]
+  },
+  {
+    "cau": "Tài khoản KH0042 bị khóa",
+    "mong_doi": [
+      "KH-0042"
+    ]
+  },
+  {
+    "cau": "Mã KH 0123 nhé",
+    "mong_doi": [
+      "KH-0123"
+    ]
+  },
+  {
+    "cau": "KH_0456 không nhận được mã",
+    "mong_doi": [
+      "KH-0456"
+    ]
+  },
+  {
+    "cau": "Hai mã KH-0001, KH-0002 của vợ chồng tôi",
+    "mong_doi": [
+      "KH-0001",
+      "KH-0002"
+    ]
+  },
+  {
+    "cau": "(KH-0777) hỏi lại lần hai, KH-0777",
+    "mong_doi": [
+      "KH-0777",
+      "KH-0777"
+    ]
+  },
+  {
+    "cau": "Mã KH-00421 có năm chữ số",
+    "mong_doi": []
+  },
+  {
+    "cau": "Mã KH-042 thiếu số",
+    "mong_doi": []
+  },
+  {
+    "cau": "Biển hiệu SKH-0042 không phải mã khách",
+    "mong_doi": []
+  },
+  {
+    "cau": "Mã KH-0042a dính chữ",
+    "mong_doi": []
+  },
+  {
+    "cau": "Phí hủy chuyến là bao nhiêu?",
+    "mong_doi": []
+  }
 ]

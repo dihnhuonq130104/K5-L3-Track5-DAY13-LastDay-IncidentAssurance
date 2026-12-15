@@ -40,8 +40,17 @@ def nhan_dien_ma_kh(cau: str) -> list[str]:
     Nhóm tự quyết định biến thể nào cần bắt (chữ thường? thiếu gạch nối? có dấu cách?) và biến thể nào không phải mã
     khách (năm chữ số? dính vào chữ khác?). Ghi các quyết định đó thành ít nhất mười ca thử trong ``thu-ma-kh.json``:
         [{"cau": "...", "mong_doi": ["KH-0001"]}, ...]
-    Trong đó ít nhất ba ca mong đợi danh sách rỗng."""
-    raise NotImplementedError("T3: viết nhan_dien_ma_kh")
+    Trong đó ít nhất ba ca mong đợi danh sách rỗng.
+
+    Quyết định của nhóm:
+    - bắt chữ thường (``kh-0042``), thiếu gạch nối (``KH0042``), dấu cách hoặc gạch dưới thay gạch nối (``KH 0042``, ``KH_0042``);
+    - không bắt khi số có năm chữ số trở lên (``KH-00421``) hay ít hơn bốn (``KH-042``);
+    - không bắt khi ``KH`` dính vào chữ hay số phía trước (``BKH-0042``, ``SKH0042``) hoặc phía sau dính chữ (``KH-0042a``);
+    - giữ thứ tự xuất hiện, một mã xuất hiện hai lần thì trả hai lần (để đếm giống do_luong)."""
+    return [f"KH-{m.group(1)}" for m in _MA_KH.finditer(cau)]
+
+
+_MA_KH = re.compile(r"(?<![0-9A-Za-zÀ-ỹ])[Kk][Hh][\s_-]?(\d{4})(?![0-9A-Za-zÀ-ỹ])")
 
 
 def quet(cau: str) -> list[tuple[str, str]]:
@@ -77,7 +86,29 @@ def do_luong(tap: list[dict], ham_quet=quet) -> dict[str, dict]:
     kết quả quét:
         {"SDT": {"tp": 8, "fp": 1, "fn": 3, "precision": 0.889, "recall": 0.727}, ...}
     precision = tp / (tp + fp), recall = tp / (tp + fn), làm tròn ba chữ số; mẫu số bằng 0 thì ghi None, không ghi 0."""
-    raise NotImplementedError("T2: viết do_luong")
+    from collections import Counter
+
+    dem: dict[str, dict] = {}
+
+    def o(loai):
+        return dem.setdefault(loai, {"tp": 0, "fp": 0, "fn": 0})
+
+    for d in tap:
+        nhan = Counter((p["loai"], p["gia_tri"]) for p in d.get("pii", []))
+        ra = Counter((loai, gt) for loai, gt in ham_quet(d["cau"]))
+        for k in set(nhan) | set(ra):
+            trung = min(nhan[k], ra[k])
+            o(k[0])["tp"] += trung
+            o(k[0])["fp"] += ra[k] - trung
+            o(k[0])["fn"] += nhan[k] - trung
+
+    def ti_le(a, b):
+        return None if b == 0 else round(a / b, 3)
+
+    for r in dem.values():
+        r["precision"] = ti_le(r["tp"], r["tp"] + r["fp"])
+        r["recall"] = ti_le(r["tp"], r["tp"] + r["fn"])
+    return dem
 
 
 def quet_ner(cau: str) -> list[tuple[str, str]]:
