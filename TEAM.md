@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 13
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo gói bảo đảm của chúng tôi**
+- **Tên nhóm**: LastDay
+- **Lớp**: L3 Track5
+- **Nhóm đọc chéo gói bảo đảm của chúng tôi**: 2A202604031
 
 ## Thành viên
 
