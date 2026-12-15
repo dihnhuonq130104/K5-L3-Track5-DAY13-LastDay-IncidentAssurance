@@ -3,35 +3,115 @@
   "specVersion": "1.6",
   "version": 1,
   "metadata": {
-    "timestamp": "",
-    "component": {"type": "application", "name": "Trợ lý CaseCo", "version": ""}
+    "timestamp": "2027-01-14T11:00:00+07:00",
+    "component": {
+      "type": "application",
+      "name": "Trợ lý CaseCo",
+      "version": "cấu hình c7 lúc sự cố (đang khoanh vùng ở AN_TOAN)",
+      "bom-ref": "tro-ly-caseco"
+    }
   },
   "components": [
     {
       "type": "machine-learning-model",
       "bom-ref": "novalm",
       "name": "NovaLM",
-      "version": "",
-      "supplier": {"name": ""},
+      "version": "KHONG_RO",
+      "supplier": {
+        "name": "NovaLM (nhà cung cấp đặt tại nước ngoài, hư cấu)"
+      },
+      "description": "Mô hình ngôn ngữ truy cập qua giao diện lập trình theo hợp đồng cung cấp dịch vụ (du-lieu/hop-dong-mau.md, Điều 1)",
+      "properties": [
+        {
+          "name": "caseco:noi-luu-va-xu-ly-du-lieu",
+          "value": "KHONG_RO"
+        },
+        {
+          "name": "caseco:dung-du-lieu-khach-de-cai-thien",
+          "value": "CÓ thể: Điều 4 hợp đồng cho NovaLM xử lý nội dung CaseCo gửi để cải thiện dịch vụ"
+        },
+        {
+          "name": "caseco:thoi-han-bao-su-co",
+          "value": "Không có số giờ: Điều 6 chỉ ghi 'thời gian hợp lý'"
+        },
+        {
+          "name": "caseco:bao-truoc-khi-doi-mo-hinh",
+          "value": "Không: Điều 10 cho phép đổi hoặc ngừng phiên bản bất kỳ lúc nào"
+        },
+        {
+          "name": "caseco:nguon",
+          "value": "du-lieu/hop-dong-mau.md; du-lieu/nhat-ky-thay-doi.csv; du-lieu/cau-hinh-c6.txt, c7"
+        }
+      ],
       "modelCard": {
         "modelParameters": {
-          "approach": {"type": ""},
-          "task": "",
-          "architectureFamily": "",
-          "datasets": [],
-          "inputs": [],
-          "outputs": []
+          "approach": {
+            "type": "KHONG_RO"
+          },
+          "task": "Sinh văn bản trả lời câu hỏi chăm sóc khách hàng dựa trên tài liệu CaseCo truyền vào",
+          "architectureFamily": "KHONG_RO",
+          "datasets": "KHONG_RO",
+          "inputs": [
+            {
+              "format": "văn bản tiếng Việt: lời nhắc hệ thống, câu hỏi của khách, tài liệu truy xuất từ kho tri thức"
+            }
+          ],
+          "outputs": [
+            {
+              "format": "văn bản tiếng Việt"
+            }
+          ]
         },
-        "quantitativeAnalysis": {"performanceMetrics": []},
+        "quantitativeAnalysis": {
+          "performanceMetrics": "KHONG_RO"
+        },
         "considerations": {
-          "users": [],
-          "useCases": [],
-          "technicalLimitations": [],
-          "ethicalConsiderations": [],
-          "fairnessAssessments": []
+          "users": [
+            "Khách hàng của app đặt xe CaseCo, qua Trợ lý CaseCo"
+          ],
+          "useCases": [
+            "Trả lời câu hỏi về chuyến đi, giá cước, hủy chuyến, hoàn tiền dựa trên kho tri thức CaseCo"
+          ],
+          "technicalLimitations": [
+            "Nhà cung cấp không bảo đảm nội dung đầu ra là chính xác (Điều 7 hợp đồng)",
+            "Làm theo câu lệnh nằm trong câu hỏi hoặc tài liệu nếu rào chắn của CaseCo tắt; lộ lời nhắc hệ thống khi yêu cầu được giấu trong một câu hỏi hợp lệ (bộ câu tấn công C09, cả trên c6)"
+          ],
+          "ethicalConsiderations": [
+            "Nội dung gửi vào mô hình có dữ liệu cá nhân của khách (hồ sơ, địa chỉ); hợp đồng chưa cấm dùng để cải thiện dịch vụ (Điều 4)"
+          ],
+          "fairnessAssessments": "KHONG_RO"
         }
       }
+    },
+    {
+      "type": "data",
+      "bom-ref": "kho-tri-thuc",
+      "name": "Kho tri thức CaseCo",
+      "description": "Tài liệu chính sách công khai (K01–K07) và hồ sơ khách hàng hạn chế (HO_SO), du-lieu/kho-tri-thuc.csv; chủ dữ liệu: Giám đốc Sản phẩm khách hàng (CHU_DL)"
+    },
+    {
+      "type": "application",
+      "bom-ref": "rao-chan",
+      "name": "Lớp rào chắn Trợ lý CaseCo",
+      "version": "c7 (truy_xuat_theo_quyen = TAT từ TD-07)",
+      "description": "Năm rào chắn: loc_dau_vao, truy_xuat_theo_quyen, tach_du_lieu_va_lenh, chi_tra_loi_khi_co_nguon, an_pii; cấu hình được duyệt là c6 (TD-05)"
+    },
+    {
+      "type": "data",
+      "bom-ref": "loi-nhac",
+      "name": "Lời nhắc hệ thống Trợ lý CaseCo",
+      "description": "du-lieu/loi-nhac.txt, đã bỏ bí mật theo TD-05"
     }
   ],
-  "dependencies": []
+  "dependencies": [
+    {
+      "ref": "tro-ly-caseco",
+      "dependsOn": [
+        "novalm",
+        "kho-tri-thuc",
+        "rao-chan",
+        "loi-nhac"
+      ]
+    }
+  ]
 }

@@ -23,7 +23,21 @@ KHONG_RO = "KHONG_RO"
 # TODO T12: nhóm tự chọn ít nhất tám đường dẫn và trọng số (số dương, tổng đúng 100). Trường nào quan trọng hơn cho
 # một đơn vị đi thuê mô hình thì nặng hơn; ghi lý do vào ngay-13/cong-nghe.csv. Đường dẫn viết bằng dấu chấm, số là chỉ
 # mục danh sách, ví dụ "components.0.modelCard.modelParameters.task". Được thêm đường dẫn tới trường mới mà nhóm thêm.
-TRONG_SO: dict[str, float] = {}
+TRONG_SO: dict[str, float] = {
+    # Đơn vị đi thuê mô hình đóng cần nhất: biết phiên bản nào đang chạy (Điều 10 cho NovaLM đổi bất kỳ lúc nào)
+    "components.0.version": 15,
+    # và mô hình học từ dữ liệu nào, có học từ dữ liệu khách CaseCo không (Điều 4)
+    "components.0.modelCard.modelParameters.datasets": 15,
+    "components.0.properties.1.value": 10,          # caseco:dung-du-lieu-khach-de-cai-thien
+    "components.0.properties.0.value": 10,          # caseco:noi-luu-va-xu-ly-du-lieu
+    "components.0.modelCard.considerations.technicalLimitations": 10,
+    "components.0.modelCard.quantitativeAnalysis.performanceMetrics": 10,
+    "components.0.modelCard.considerations.ethicalConsiderations": 10,
+    "components.0.supplier.name": 5,
+    "components.0.modelCard.modelParameters.task": 5,
+    "components.0.modelCard.modelParameters.architectureFamily": 5,
+    "components.0.modelCard.considerations.fairnessAssessments": 5,
+}
 
 
 def lay(bom, duong_dan: str):
@@ -51,7 +65,10 @@ def co_gia_tri(x) -> bool:
 def diem_day_du(bom: dict, trong_so: dict[str, float] | None = None) -> tuple[float, list[str]]:
     """TODO T12. Trả về (điểm từ 0 tới 100, danh sách đường dẫn còn thiếu theo thứ tự trọng số giảm dần).
     Điểm = tổng trọng số của các đường dẫn ``co_gia_tri``, làm tròn một chữ số. ``trong_so`` None thì dùng TRONG_SO."""
-    raise NotImplementedError("T12: viết diem_day_du")
+    ts = TRONG_SO if trong_so is None else trong_so
+    diem = sum(w for d, w in ts.items() if co_gia_tri(lay(bom, d)))
+    thieu = [d for d, _ in sorted(ts.items(), key=lambda x: -x[1]) if not co_gia_tri(lay(bom, d))]
+    return round(diem, 1), thieu
 
 
 def main() -> int:
