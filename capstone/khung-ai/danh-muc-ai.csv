@@ -3,10 +3,14 @@ A01,Ước tính thời gian đến (ETA),CO,Báo khách số phút xe tới,"H�
 A02,Giá cao điểm,KHONG,,,,,,,
 A03,Gợi ý điểm đến,CO,Gợi ý điểm đến khi khách mở app,Lịch sử chuyến của từng khách,TU_DONG,Khách hàng,THAP,,Giám đốc Sản phẩm khách hàng
 A04,Khóa tài khoản sau 5 lần sai mật khẩu,KHONG,,,,,,,
-A05,Phát hiện cuốc xe gian lận,CO,"Chấm điểm bất thường, tạm giữ tiền cuốc nghi gian lận","GPS, thời gian, thanh toán",TU_DONG,"Tài xế, khách hàng",CAO,"Nhóm Xử lý khiếu nại tài xế, xem lại trong 24 giờ",Trưởng phòng Quản lý rủi ro
+A05,Phát hiện cuốc xe gian lận,CO,"Chấm điểm bất thường, tạm giữ tiền cuốc nghi gian lận","GPS, thời gian, thanh toán",TU_DONG,"Tài xế, khách hàng",CAO,"Nhóm Xử lý khiếu nại tài xế, xem lại trong 24 giờ",Trưởng khối Vận hành
 A06,Chatbot hỗ trợ khách,CO,Trả lời câu hỏi thường gặp,"Kho câu hỏi, chính sách giá, lịch sử hội thoại",TU_DONG,Khách hàng,TRUNG_BINH,Nhân viên chăm sóc khách hàng nhận chuyển tiếp,Giám đốc Chăm sóc khách hàng
 A07,Từ chối hồ sơ tài xế trên 60 tuổi,KHONG,,,,,,,
 A08,Điểm an toàn lái xe (SafeScore),CO,"Xếp hạng an toàn, ảnh hưởng thưởng và kỷ luật","Phanh gấp, tăng tốc, tốc độ từ app tài xế",HO_TRO,Tài xế,CAO,Trưởng nhóm Vận hành tài xế,Giám đốc Vận hành tài xế
 A09,Thưởng đủ 40 chuyến mỗi tuần,KHONG,,,,,,,
 A10,Duyệt nhanh hồ sơ tài xế (DriverFast),CO,Đề xuất duyệt hay từ chối hồ sơ ứng tuyển,Hồ sơ ứng tuyển 2025–2026 có đồng ý (977 hồ sơ),HO_TRO,Ứng viên tài xế,CAO,Nhân viên tuyển dụng quyết định cuối,Trưởng phòng Tuyển dụng tài xế
 A11,"Xác thực khuôn mặt tài xế (FaceCheck, Ngày 6)",CO,Đối chiếu khuôn mặt trước ca làm,"Ảnh khuôn mặt, ảnh hồ sơ",TU_DONG,Tài xế,CAO,Trưởng nhóm Vận hành tài xế mở khóa thủ công,Giám đốc Vận hành tài xế
+A12,Trợ lý lập trình dạng tiện ích trình duyệt,CO,Gợi ý mã nguồn cho lập trình viên,Mã nguồn nội bộ,HO_TRO,Lập trình viên CaseCo,THAP,Lập trình viên tự xem và quyết định dùng gợi ý,Giám đốc Công nghệ
+A13,ChatMau bản web miễn phí (Marketing),CO,Viết quảng cáo và tóm tắt phản hồi khách,"Nội dung quảng cáo, phản hồi của khách",HO_TRO,Khách hàng,TRUNG_BINH,Nhân viên Marketing duyệt trước khi đăng,Trưởng phòng Marketing
+A14,Trình dịch AI trực tuyến (Pháp chế),CO,Dịch hợp đồng với đối tác nước ngoài,Hợp đồng với đối tác nước ngoài,HO_TRO,"Đối tác, CaseCo",THAP,Chuyên viên Pháp chế đọc lại bản dịch,Trưởng phòng Pháp chế
+A15,Ghi biên bản họp tự động bản dùng thử (Nhân sự),CO,Ghi âm và tóm tắt cuộc họp,Ghi âm và nội dung cuộc họp,HO_TRO,Nhân viên dự họp,THAP,Người chủ trì họp duyệt biên bản,Trưởng phòng Nhân sự
